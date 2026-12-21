@@ -1,0 +1,33 @@
+{
+ "n": 3487,
+ "name": "Water-Wise Garden Sowing Calendar",
+ "function": "turns a sowing day for dry beds into germination, harvest and succession dates",
+ "palette": "#22d3ee",
+ "layout": "orbit",
+ "port": 34870,
+ "defaults": [
+  60.0,
+  10.0,
+  80.0,
+  14.0
+ ],
+ "result": [
+  70.0,
+  140.0,
+  74.0,
+  70.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 12 #22d3ee78 40 92 56 92 76 A32 32 0 1 1 28 76 #22d3ee28 56 42 40 60 12Z\" fill=\"#22d3ee\"/></svg>"
+}
