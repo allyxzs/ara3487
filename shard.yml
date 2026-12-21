@@ -1,0 +1,10 @@
+name: ara3487
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Water-Wise Garden Sowing Calendar — turns a sowing day for dry beds into germination, harvest and succession dates (ARA 3487, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3487:
+    main: src/main.cr
